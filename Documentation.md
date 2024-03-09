@@ -1,5 +1,44 @@
 Welcome to the OpenWeatherSDK documentation!
 
+1. OpenWeatherSDK Documentation
+
+   - [package io.github.fireg45.openweathersdk](#package-iogithubfireg45openweathersdk)
+   - [public class OpenWeatherSDK](#public-class-openweathersdk)
+   - [public static OpenWeatherSDK factory(String apiKey, OpenWeatherSDKMode mode)](#public-static-openweathersdk-factorystring-apikey-openweathersdkmode-mode)
+   - [public void releaseSDKObject()](#public-void-releasesdkobject)
+   - [public WeatherInfo getWeatherInfo(String cityName)](#public-weatherinfo-getweatherinfostring-cityname)
+   - [public JSONObject getWeatherAsJsonObject(String cityName)](#public-jsonobject-getweatherasjsonobjectstring-cityname)
+   - [public String getWeatherAsJsonString(String cityName)](#public-string-getweatherasjsonstringstring-cityname)
+   - [private boolean weatherIsExpired(CachedWeather cachedWeather)](#private-boolean-weatherisexpiredcachedweather-cachedweather)
+   - [private HttpRequest getRequest(String cityName)](#private-httprequest-getrequeststring-cityname)
+   - [private WeatherInfo weatherRequestPolling(String cityName)](#private-weatherinfo-weatherrequestpollingstring-cityname)
+   - [private WeatherInfo weatherRequestOnDemand(String city)](#private-weatherinfo-weatherrequestondemandstring-city)
+   - [private WeatherInfo queryWeather(String cityName)](#private-weatherinfo-queryweatherstring-cityname)
+   - [private WeatherInfo handleRequest(HttpRequest weatherRequest, String cityName)](#private-weatherinfo-handlerequesthttprequest-weatherrequest-string-cityname)
+   - [private CachedWeather getCachedWeather(String cityName)](#private-cachedweather-getcachedweatherstring-cityname)
+   - [private void cacheWeatherInfo(String city, WeatherInfo weatherInfo)](#private-void-cacheweatherinfostring-city-weatherinfo-weatherinfo)
+   
+2. OpenWeatherSDKMode Documentation
+
+   - [package io.github.fireg45.openweathersdk](#package-iogithubfireg45openweathersdk)
+   - [public enum OpenWeatherSDKMode](#public-enum-openweathersdkmode)
+   - ON_DEMAND
+   - POLLING
+
+3. CachedWeather
+
+   - [package io.github.fireg45.openweathersdk](#package-iogithubfireg45openweathersdk)
+   - public class CachedWeather
+
+4. Exceptions
+
+   - [OpenWeatherSDKBadRequestException](#openweathersdkbadrequestexception)
+   - [OpenWeatherSDKNotFoundException](#openweathersdknotfoundexception)
+   - [OpenWeatherSDKServerException](#openweathersdkserverexception)
+   - [OpenWeatherSDKTooManyRequestsException](#openweathersdktoomanyrequestsexception)
+   - [OpenWeatherSDKUnauthorizedException](#openweathersdkunauthorizedexception)
+
+
 # OpenWeatherSDK
 # Documentation
 
