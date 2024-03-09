@@ -22,13 +22,13 @@ Welcome to the OpenWeatherSDK documentation!
 
    - [package io.github.fireg45.openweathersdk](#package-iogithubfireg45openweathersdk)
    - [public enum OpenWeatherSDKMode](#public-enum-openweathersdkmode)
-   - ON_DEMAND
-   - POLLING
+   - [ON_DEMAND](#ON_DEMAND)
+   - [POLLING](#POLLING)
 
 3. CachedWeather
 
    - [package io.github.fireg45.openweathersdk](#package-iogithubfireg45openweathersdk)
-   - public class CachedWeather
+   - [public class CachedWeather](#public-class-OpenWeatherSDK)
 
 4. Exceptions
 
@@ -37,10 +37,6 @@ Welcome to the OpenWeatherSDK documentation!
    - [OpenWeatherSDKServerException](#openweathersdkserverexception)
    - [OpenWeatherSDKTooManyRequestsException](#openweathersdktoomanyrequestsexception)
    - [OpenWeatherSDKUnauthorizedException](#openweathersdkunauthorizedexception)
-
-
-# OpenWeatherSDK
-# Documentation
 
 ## `package io.github.fireg45.openweathersdk`
 
@@ -144,7 +140,7 @@ Cache the weather information for the city.
    * `weatherInfo` — The WeatherInfo object to cache.
 
 # OpenWeatherSDKMode
-# Documentation
+
 
 ## `package io.github.fireg45.openweathersdk`
 
@@ -164,7 +160,7 @@ Represents the polling mode where weather information is retrieved for all cache
 
 # CachedWeather
 
-# Documentation
+
 
 ## `@Data public class CachedWeather`
 
@@ -180,7 +176,7 @@ Constructs a new CachedWeather object with the provided WeatherInfo.
 
 ## OpenWeatherSDKBadRequestException
 
-# Documentation
+
 
 ## `public class OpenWeatherSDKBadRequestException extends RuntimeException`
 
@@ -194,7 +190,7 @@ Constructs a new OpenWeatherSDKBadRequestException with the specified detail mes
 
 ## OpenWeatherSDKNotFoundException
 
-# Documentation
+
 
 ## `public class OpenWeatherSDKNotFoundException extends RuntimeException`
 
@@ -208,7 +204,7 @@ Constructs a new OpenWeatherSDKNotFoundException with the specified detail messa
 
 ## OpenWeatherSDKServerException
 
-# Documentation
+
 
 ## `public class OpenWeatherSDKServerException extends RuntimeException`
 
@@ -222,7 +218,7 @@ Constructs a new OpenWeatherSDKServerException with the specified detail message
 
 ## OpenWeatherSDKTooManyRequestsException
 
-# Documentation
+
 
 ## `public class OpenWeatherSDKTooManyRequestsException extends RuntimeException`
 
@@ -236,7 +232,7 @@ Constructs a new OpenWeatherSDKTooManyRequestsException with the specified detai
 
 ## OpenWeatherSDKUnauthorizedException
 
-# Documentation
+
 
 ## `public class OpenWeatherSDKUnauthorizedException extends RuntimeException`
 
@@ -247,3 +243,4 @@ Exception thrown when the OpenWeatherSDK encounters an unauthorized request.
 Constructs a new OpenWeatherSDKUnauthorizedException with the specified detail message.
 
  * **Parameters:** `message` — The detail message.
+
