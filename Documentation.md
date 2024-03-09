@@ -154,39 +154,27 @@ An enumeration representing the mode of operation for the OpenWeatherSDK.
 
 Enum defining the modes of operation for the OpenWeatherSDK.
 
-## `ON_DEMAND,`
+## `ON_DEMAND`
 
 Represents the on-demand mode where weather information is retrieved only when requested.
 
-## `POLLING }`
+## `POLLING`
 
 Represents the polling mode where weather information is retrieved for all cached cities.
 
 # CachedWeather
 
-package io.github.fireg45.openweathersdk;
+# Documentation
 
-import lombok.Data;
-import io.github.fireg45.openweathersdk.dto.WeatherInfo;
+## `@Data public class CachedWeather`
 
-/**
- * Represents a cached weather information along with timestamp.
- */
-@Data
-public class CachedWeather {
-    private WeatherInfo weatherInfo;
-    private long timestampInMillis;
+Represents a cached weather information along with timestamp.
 
-    /**
-     * Constructs a new CachedWeather object with the provided WeatherInfo.
-     *
-     * @param weatherInfo The weather information to be cached.
-     */
-    public CachedWeather(WeatherInfo weatherInfo) {
-        this.weatherInfo = weatherInfo;
-        timestampInMillis = System.currentTimeMillis();
-    }
-}
+## `public CachedWeather(WeatherInfo weatherInfo)`
+
+Constructs a new CachedWeather object with the provided WeatherInfo.
+
+ * **Parameters:** `weatherInfo` — The weather information to be cached.
 
 # Exceptions
 
